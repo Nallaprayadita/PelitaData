@@ -1,0 +1,16 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class Tanggapan extends Model
+{
+    protected $table = 'tanggapan'; // paksa pakai tabel tanggapan
+
+    protected $fillable = [
+        'nama',
+        'pesan',
+        'rating',
+    ];
+}

@@ -1,0 +1,46 @@
+body {
+    font-family: 'Raleway', sans-serif;
+}
+
+h1, h3 {
+    color: #1e3a8a;
+}
+
+body{
+scroll-behavior:smooth;
+}
+
+.navbar{
+background:#0f2a44;
+}
+
+.navbar a{
+color:white !important;
+}
+
+.hero{
+background:url('../img/hero-bontang.jpg') center/cover;
+color:white;
+padding:120px 0;
+}
+
+.section-blue{
+background:#f0f7ff;
+}
+
+.layanan-card{
+transition:.3s;
+border:none;
+border-radius:12px;
+}
+
+.layanan-card:hover{
+transform:translateY(-10px);
+background:#0f2a44;
+color:white;
+}
+
+.layanan-card:hover .btn{
+background:white;
+color:#0f2a44;
+}
